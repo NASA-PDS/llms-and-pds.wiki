@@ -14,7 +14,7 @@ Examples of English string (Sentence) produced from PDS created tokenizer:
 
 After the sentences were embedded, the researcher was able to find the semantic similarity between the two PDS4 Labels and Search Terms, directly dealing with Cassini and Insight missions. The results were the following:
 
- **Term**  **Cassini**   **Insight**
+   **Term**       **Cassini**      **Insight**
 * soccer [-0.01349291] [-0.01073542]
 * saturn [0.15670271] [0.11041924]
 * cassini [0.18930894] [0.16579549]
@@ -39,8 +39,9 @@ The purpose of the Universal Sentence Encoder is to get the Cosine Similarity be
 ***
 
 **References**
+
 Cer, D., Yang, Y., Kong, S., Hua, N., Limtiaco, N., John, R. St., Constant, N., Guajardo-Cespedes, M., Yuan, S., Tar, C., Sung, Y.-H., Strope, B., &amp; Kurzweil, R. (2018, April 12). Universal sentence encoder. Computation and Language. 1-7. https://doi.org/10.48550/arXiv.1803.11175
---
+
 
 
 <br class="Apple-interchange-newline" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">
