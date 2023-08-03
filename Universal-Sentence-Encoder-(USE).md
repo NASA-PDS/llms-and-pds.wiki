@@ -14,7 +14,7 @@ Examples of English string (Sentence) produced from PDS created tokenizer:
 
 After the sentences were embedded, the researcher was able to find the semantic similarity between the two PDS4 Labels and Search Terms, directly dealing with Cassini and Insight missions. The results were the following:
 
-*    **Term**       **Cassini**      **Insight**
+*    [**Term**]       [**Cassini**]    [**Insight**]
 * ["soccer", [-0.01349291], [-0.01073542]],
 * ["saturn", [0.15670271], [0.11041924]],
 * ["cassini", [0.18930894], [0.16579549]],
