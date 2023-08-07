@@ -8,22 +8,23 @@ Examples of English string (words) produced from PDS created tokenizer:
 
 After the words were embedded, the researcher was able to find the semantic similarity between the two PDS4 Labels and Search Terms, directly dealing with Cassini and Insight missions. The results were the following:
 
-* ["search_term", "Cassini", "Insight"],
-* ["soccer", 0.356832, 0.343131],
-* ["saturn", 1.000000, 0.325393],
-* ["cassini", 1.000000, 0.348648],
-* ["casinni", 0.365017, 0.332456],
-* ["huygens", 0.525434, 0.526125],
-* ["orbiter", 1.000000, 0.493483],
-* ["rss", 1.000000, 1.000000],
-* ["ionospheric", 1.000000, 0.385774],
-* ["ionosphere", 1.000000, 0.385774],
-* ["electron density", 1.000000, 0.439092],
-* ["insight", 0.472192, 1.000000],
-* ["context camera", 0.682067, 1.000000],
-* ["camera", 0.364133, 1.000000],
-* ["mars", 0.376055, 1.000000],
-* ["image", 0.383977, 1.000000]]
+| Search Terms     |   Cassini |   Insight |
+|:-----------------|----------:|----------:|
+| soccer           |  0.356832 |  0.343131 |
+| saturn           |  1        |  0.325393 |
+| cassini          |  1        |  0.348648 |
+| casinni          |  0.365017 |  0.332456 |
+| huygens          |  0.525434 |  0.526125 |
+| orbiter          |  1        |  0.493483 |
+| rss              |  1        |  1        |
+| ionospheric      |  1        |  0.385774 |
+| ionosphere       |  1        |  0.385774 |
+| electron density |  1        |  0.439092 |
+| insight          |  0.472192 |  1        |
+| context camera   |  0.682067 |  1        |
+| camera           |  0.364133 |  1        |
+| mars             |  0.376055 |  1        |
+| image            |  0.383977 |  1        |
 
 **Analysis**
 The results were promising from the GPT2 model. For the Cassini label, the terms 'ionospheric' and 'ionosphere' have a similarity score of [1.000000] for both words indicating that the two terms are exactly similar to the reference point of 1. The term "casinni' a misspelled version of 'cassini' had a similarity score from the Cassini label of [0.365017], while this score isn't great, it is more promising than the pre-trained embedding models we've worked with previously. In the Insight label, both the terms 'context camera' and 'camera' both have a similarity score of [1.000000]. This is very promising and something we have not seen in previous pre-trained embedding models. 
