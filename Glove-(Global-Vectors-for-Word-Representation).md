@@ -7,23 +7,24 @@ Glove is designed to learn distributed representations (embeddings) of words in 
 
 After the words were embedded, the researcher was able to find the semantic similarity between the two PDS4 Labels and Search Terms, directly dealing with Cassini and Insight missions. The results were the following:
 
-* ["search_term", "Cassini", "insight"],
-* ["soccer", [0.27177536, 0.31705478]],
-* ["saturn", [0.99999994, 0.44722846]],
-* ["cassini", [1.0, 0.40635788]],
-* ["casinni", "term not found in model"],
-* ["casinni", [('nan'), ('nan')]],
-* ["huygens", [0.5465561, 0.33602884]],
-* ["orbiter", [1.0000001, 0.7565523]],
-* ["rss", [1.0000001, 0.44784412]],
-* ["ionospheric", [1.0, 0.3515733]],
-* ["ionosphere", [1.0000001, 0.42929316]],
-* ["electron density", [1.0000001, 0.5338855]],
-* ["insight", [0.49628216, 1.0]],
-* ["context camera", [1.0, 1.0000001]],
-* ["camera", [0.5080684, 1.0000001]],
-* ["mars", [0.3275746, 0.99999994]],
-* ["image", [0.4615137, 0.99999994]]
+| Search Terms     |   Cassini |   Insight |
+|:-----------------|----------:|----------:|
+| soccer           | 0.271775  | 0.317055  |
+| saturn           | 0.999999  | 0.447228  |
+| cassini          | 1         | 0.406358  |
+| casinni          | NIM       | NIM       |
+| huygens          | nan       | nan       |
+| orbiter          | 0.546556  | 0.336029  |
+| rss              | 1         | 0.756552  |
+| ionospheric      | 1         | 0.447844  |
+| ionosphere       | 1         | 0.351573  |
+| electron density | 1         | 0.429293  |
+| insight          | 1         | 0.533885  |
+| context camera   | 0.496282  | 1         |
+| camera           | 1         | 1         |
+| mars             | 0.508068  | 1         |
+| image            | 0.327575  | 0.999999  |
+
 
 **Analysis**
 
