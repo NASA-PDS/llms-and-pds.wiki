@@ -2,6 +2,9 @@
 
 Glove is designed to learn distributed representations (embeddings) of words in a continuous vector space. Glove embeddings have been widely used in a range of NLP applications including text classification, information retrieval, sentiment analysis, and machine translation. Glove leverages the global word co-occurrence statistics from a large corpus to learn word embeddings. This allows Glove to capture semantic relationships between words based on their co-occurrence patterns, such as synonymous words appearing in similar contexts. 
 
+Examples of word produced from PDS created tokenizer to be fed into Glove:
+
+['pds', 'context', 'instrument', 'referencetype', 'earth', 'sun', object length']
 
 ***
 
@@ -25,8 +28,8 @@ After the words were embedded, the researcher was able to find the semantic simi
 | mars             | 0.3275746  | 0.99999994 |
 | image            | 0.4615137  | 0.99999994 |
 
-**Analysis**
 
+**Analysis** Glove embeddings offered a reflection of the relationships learned from the data. The misspelled version of 'Cassini' was stated to not be in model. This is a common trend among tested pre-trained embedding models. The terms context camera and camera have a 1 for a semantic similarity score which is promising for the insight label. Ionospheric and ionosphere also have a score of 1 which is very promising. The Glove model features more semantic similarity scores closer to 1 than previous pre-trained embedding models we have tested. This could also be due to the tokenization of words vs sentences as compared to the Universal Sentence Encoder. However, the Huygens, score is very low as it should have been found in the cassini label. Overall, this test was successful as it has proved that word embeddings can potentially be successful. 
 
 ***
 
