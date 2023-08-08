@@ -1,8 +1,8 @@
 Wiki2Vec is a natural language processing technique for distributed representations of words. Wiki2Vec builds on the popular Word2Vec which is a popular embedding model for learning word embeddings from a large text corpora. It is also based on the Word2Vec skip-gram model that learns to predict neighboring words given each word in corpora. Wiki2Vec is a vector space, it is a model that captures relationships and similarities between words and entities. The embeddings are used for various tasks such as entity linking, named entity recognition, entity relatedness, and question answering.
 
-Examples of word produced from PDS created tokenizer to be fed into Glove:
+Examples of word produced from PDS created tokenizer to be fed into Wiki2Vec:
 
-['pds', 'context', 'instrument', 'referencetype', 'earth', 'sun', object length']
+['pds', 'context', 'instrument', 'referencetype', 'earth', 'sun', objectlength']
 
 
 
@@ -28,7 +28,7 @@ Examples of word produced from PDS created tokenizer to be fed into Glove:
 | image            | 0.5674547  | 1.0        |
 
 
-
+**Analysis**
 
 ***
 
