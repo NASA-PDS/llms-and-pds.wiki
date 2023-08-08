@@ -4,7 +4,7 @@ Glove is designed to learn distributed representations (embeddings) of words in 
 
 Examples of word produced from PDS created tokenizer to be fed into Glove:
 
-['pds', 'context', 'instrument', 'referencetype', 'earth', 'sun', object length']
+['pds', 'context', 'instrument', 'referencetype', 'earth', 'sun', objectlength']
 
 ***
 
