@@ -56,7 +56,7 @@ Examples of word produced from PDS created tokenizer to be fed into Glove:
 | image            |  0.492716 |  1        |
 
 **Analysis**
-
+Researchers were able to embed both sentences and words with the SBERT model. From the data, it was gathered that embedded and tokenized words found higher semantic similarity than the embedded and tokenized sentences. In the future, we would need to focus on the tokenization and embedding of sentences due to context being lost when words are just tokenized. The semantic similarity of the sentences made no good results. In the future, PDS would need to find a better tokenization standard for tokenizing XML data into sentences. As it stands, the user would not be able to find any good results when entering search terms attempting to quickly find PDS data. The words were able to come with good results at no surprise. In the future, a combination of tokenized words, sentences, and phrases may be necessary to get a desired result. 
 
 ***
 
