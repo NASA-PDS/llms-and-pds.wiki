@@ -22,7 +22,7 @@ Wiki2Vec is a natural language processing technique for distributed representati
 | camera           | 0.5541305  | 0.99999994 |
 | mars             | 0.7524765  | 1.0        |
 | image            | 0.5674547  | 1.0        |
---
+
 
 
 
