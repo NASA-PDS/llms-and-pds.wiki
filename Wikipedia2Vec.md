@@ -28,7 +28,8 @@ Examples of words produced from PDS created tokenizer to be fed into Wiki2Vec:
 | image            | 0.5674547  | 1.0        |
 
 
-**Analysis**
+
+**Analysis** While the Wiki2Vec numbers aren't great, the offered us a better understanding of how embeddings and tokens work in order to improve the other processes with other models. With the Wiki2Vec model we saw a promising comparison between ionospheric (1.0) and ionosphere (0.99999994). This comparison showed us that the model recognizes that these two terms are very similar to each other as they ionosphere is very close to 1. In the insight label, we also saw other terms that were very close to 1 such as insight, context camera, and camera. Context camera and camera had the same promising numbers as ionosphere and ionospheric had. While PDS wants to look more so at sentence embeddings, this test case was promising as it was the very first model we used to test the search terms and the PDS4 label embeddings. 
 
 ***
 
